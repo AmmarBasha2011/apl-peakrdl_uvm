@@ -1,20 +1,20 @@
 {
-  "name": "peakrdl_uvm",
-  "package": "peakrdl-uvm",
-  "version": "1.0.0",
-  "title": "مكتبة peakrdl_uvm — مكتبة peakrdl_uvm للغة APL للغة APL",
-  "description": "مكتبة peakrdl_uvm للغة APL. كلمات عربية للغة APL تلف حزمة peakrdl_uvm.",
-  "entry": "peakrdl_uvm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "peakrdl-uvm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "peakrdl_uvm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-peakrdl_uvm"
+ "name": "peakrdl_uvm",
+ "package": "peakrdl-uvm",
+ "version": "1.0.0",
+ "title": "مكتبة peakrdl_uvm للغة APL",
+ "description": "مكتبة peakrdl_uvm للغة APL. كلمات عربية للغة APL تلف حزمة peakrdl_uvm.",
+ "entry": "peakrdl_uvm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "peakrdl-uvm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "peakrdl_uvm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-peakrdl_uvm"
 }
